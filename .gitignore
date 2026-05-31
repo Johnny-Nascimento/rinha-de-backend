@@ -1,0 +1,8 @@
+build/
+out/
+.vs/
+official-test/
+resources/references.json.gz
+resources/references.bin
+tests/references.json.gz
+tests/references.bin
